@@ -1,0 +1,16 @@
+[package]
+name = "folder-organizer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4.46"
+dirs = "7.0.0"
+eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "glow", "wayland", "x11", "accesskit"] }
+rfd = "0.18.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+
+[dev-dependencies]
+egui_kittest = "0.38.1"
+tempfile = "3.27.0"
