@@ -12,3 +12,9 @@ It is a rather simple desktop application which sorts a messy folder into smalle
 - None of the files will get overwritten, any diplicate files will get saved with a different name.
 - For example, if there are two files named photo.jpg, after sorting, they will get named as photo (1).jpg and photo (2).jpg
 - It has editable rules on how to sort each file. We can edit organizer_rule.json to edit rules.
+
+## Download
+[Download the latest version](https://github.com/YOUR-NAME/YOUR-REPO/releases/latest)
+- **Windows:** download the `.exe` and double-click it. If Windows shows a warning, click **More info**, then **Run anyway**.
+- **Linux:** extract the `.tar.gz`, then run `./folder-organizer` in a terminal.
+- **Mac:** build it from source with `cargo run --release`.
